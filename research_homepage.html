@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>渡瀬 孝允 | 研究ホームページ</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #dbe3ef;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 32px;
+      box-shadow: 0 12px 32px rgba(37, 99, 235, 0.08);
+    }
+
+    .name {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+      color: #111827;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 0.92rem;
+      border: 1px solid #bfdbfe;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (min-width: 760px) {
+      .grid {
+        grid-template-columns: 2fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1 class="name">渡瀬 孝允</h1>
+      <p class="subtitle">研究ホームページ</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>研究内容</h2>
+        <p>
+          私は、身体拡張ロボットおよび人とロボットのインタラクションに関する研究に取り組んでいる。
+          特に、前腕の筋電位（EMG）信号からジェスチャーや力を推定し、順運動学・逆運動学などのロボット制御モデルと組み合わせることで、
+          装着型ロボットアームを直感的に操作するための手法を検討している。
+        </p>
+        <div class="tags">
+          <span class="tag">筋電位（EMG）</span>
+          <span class="tag">身体拡張</span>
+          <span class="tag">ロボティクス</span>
+          <span class="tag">ヒューマンロボットインタラクション</span>
+          <span class="tag">機械学習</span>
+        </div>
+      </div>
+
+      <div class="card contact">
+        <h2>連絡先</h2>
+        <p>氏名：渡瀬 孝允</p>
+        <p style="margin-top: 10px;">メール：<a href="mailto:watase@hlab.sys.es.osaka-u.ac.jp">watase@hlab.sys.es.osaka-u.ac.jp</a></p>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 渡瀬 孝允
+    </footer>
+  </main>
+</body>
+</html>
